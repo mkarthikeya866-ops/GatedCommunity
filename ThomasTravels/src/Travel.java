@@ -8,7 +8,7 @@ public class Travel{
 		return result;
 		
 		
-		
+		 
 		
 	}
 	
